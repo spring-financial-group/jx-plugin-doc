@@ -6,4 +6,4 @@
 [![LICENSE](https://img.shields.io/github/license/jenkins-x-plugins/jx-plugin-doc.svg)](https://github.com/jenkins-x-plugins/jx-plugin-doc/blob/master/LICENSE)
 [![Slack Status](https://img.shields.io/badge/slack-join_chat-white.svg?logo=slack&style=social)](https://slack.k8s.io/)
 
-jx-plugin-doc is a small command line tool for generating the documentation of Jenkins X plugins
+jx-plugin-doc is a small command line tool for generating the documentation of JayeX plugins
